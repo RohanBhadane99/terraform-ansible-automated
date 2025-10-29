@@ -1,0 +1,12 @@
+# Terraform files to ignore
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*.backup
+
+# SSH keys and sensitive files
+*.pem
+*.key
